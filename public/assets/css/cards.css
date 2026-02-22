@@ -1,0 +1,140 @@
+/* =========================
+   CARDS
+========================= */
+
+/* Base Card */
+.card {
+    background: var(--bg-white);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 20px;
+    border-bottom: 1px solid var(--border-color);
+    gap: 16px;
+}
+
+.card-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--text-main);
+    margin: 0;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+.card-body.p-0 {
+    padding: 0;
+}
+
+.card-footer {
+    padding: 16px 20px;
+    border-top: 1px solid var(--border-color);
+}
+
+/* Card with just padding (no header/body) */
+.card h4 {
+    font-size: 14px;
+    color: var(--text-muted);
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+.card-value {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+/* =========================
+   STAT CARDS (Dashboard)
+========================= */
+.stat-card {
+    min-height: 130px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.stat-card h4 {
+    font-size: 15px;
+    font-weight: 500;
+    margin-bottom: 0;
+}
+
+.stat-card .card-value {
+    font-size: 32px;
+    font-weight: 700;
+}
+
+/* Stat Card Colors */
+.stat-primary {
+    background: linear-gradient(135deg, #6b4eff, #8f7bff);
+}
+
+.stat-success {
+    background: linear-gradient(135deg, #22c55e, #4ade80);
+}
+
+.stat-warning {
+    background: linear-gradient(135deg, #f59e0b, #fbbf24);
+}
+
+.stat-danger {
+    background: linear-gradient(135deg, #ef4444, #f87171);
+}
+
+.stat-info {
+    background: linear-gradient(135deg, #3b82f6, #60a5fa);
+}
+
+.stat-card.stat-primary,
+.stat-card.stat-success,
+.stat-card.stat-warning,
+.stat-card.stat-danger,
+.stat-card.stat-info {
+    color: #fff;
+}
+
+.stat-card.stat-primary h4,
+.stat-card.stat-primary .card-value,
+.stat-card.stat-success h4,
+.stat-card.stat-success .card-value,
+.stat-card.stat-warning h4,
+.stat-card.stat-warning .card-value,
+.stat-card.stat-danger h4,
+.stat-card.stat-danger .card-value,
+.stat-card.stat-info h4,
+.stat-card.stat-info .card-value {
+    color: #fff;
+}
+
+/* =========================
+   MINI CARD GRID (for UI page)
+========================= */
+.mini-card-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.mini-card-grid .stat-card {
+    min-height: 100px;
+    padding: 16px;
+}
+
+.mini-card-grid .stat-card .card-value {
+    font-size: 24px;
+}
+
+.chart-container {
+    position: relative;
+    height: 300px;
+}

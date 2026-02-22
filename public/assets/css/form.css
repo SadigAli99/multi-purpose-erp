@@ -1,0 +1,602 @@
+/* =========================
+   FORMS - Base Styles
+========================= */
+
+/* Form Group */
+.form-group {
+    margin-bottom: 20px;
+}
+
+/* Label */
+.form-label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--text-main);
+}
+
+.form-label .required {
+    color: var(--danger, #ef4444);
+    margin-left: 2px;
+}
+
+/* =========================
+   INPUT / TEXTAREA
+========================= */
+.form-control {
+    width: 100%;
+    padding: 12px 14px;
+    font-size: 14px;
+    color: var(--text-main);
+    background: #fff;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    transition: all 0.2s ease;
+    outline: none;
+}
+
+.form-control::placeholder {
+    color: var(--text-muted);
+}
+
+.form-control:hover {
+    border-color: #d1d1e0;
+}
+
+.form-control:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(107, 78, 255, 0.12);
+}
+
+/* Textarea */
+textarea.form-control {
+    min-height: 100px;
+    resize: vertical;
+}
+
+/* =========================
+   INPUT WITH ICON
+========================= */
+.form-input-icon {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.form-input-icon .form-control {
+    padding-right: 42px;
+}
+
+.form-input-icon.icon-left .form-control {
+    padding-left: 42px;
+    padding-right: 14px;
+}
+
+/* Icon on left */
+.form-input-icon .input-icon {
+    position: absolute;
+    left: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 18px;
+    height: 18px;
+    color: var(--text-muted);
+    pointer-events: none;
+}
+
+/* Icon button on right (password toggle) */
+.form-input-icon .input-icon-btn {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    padding: 4px;
+    cursor: pointer;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.form-input-icon .input-icon-btn:hover {
+    color: var(--primary);
+}
+
+.form-input-icon .input-icon-btn i,
+.form-input-icon .input-icon-btn svg {
+    width: 18px;
+    height: 18px;
+}
+
+/* Both icon left + button right */
+.form-input-icon.icon-left .form-control {
+    padding-left: 42px;
+    padding-right: 42px;
+}
+
+/* =========================
+   SELECT
+========================= */
+.form-select {
+    width: 100%;
+    padding: 12px 40px 12px 14px;
+    font-size: 14px;
+    color: var(--text-main);
+    background-color: #fff;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%237a7a9d' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 14px center;
+    background-size: 16px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    cursor: pointer;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    transition: all 0.2s ease;
+    outline: none;
+}
+
+.form-select:hover {
+    border-color: #d1d1e0;
+}
+
+.form-select:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(107, 78, 255, 0.12);
+}
+
+.form-select:disabled {
+    background-color: #f6f7fb;
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+/* =========================
+   ERROR STATE
+========================= */
+.form-group.has-error .form-control,
+.form-group.has-error .form-select,
+.form-group.has-error .multi-select {
+    border-color: #ef4444;
+    background-color: #fef2f2;
+}
+
+.form-group.has-error .form-control:focus,
+.form-group.has-error .form-select:focus,
+.form-group.has-error .multi-select.focused {
+    border-color: #ef4444;
+    box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.12);
+}
+
+.form-group.has-error .form-label {
+    color: #ef4444;
+}
+
+.form-error {
+    display: none;
+    margin-top: 6px;
+    font-size: 12px;
+    color: #ef4444;
+    align-items: center;
+    gap: 6px;
+}
+
+.form-error svg,
+.form-error i {
+    width: 14px;
+    height: 14px;
+    flex-shrink: 0;
+}
+
+.form-group.has-error .form-error {
+    display: flex;
+}
+
+/* =========================
+   SUCCESS STATE
+========================= */
+.form-group.has-success .form-control,
+.form-group.has-success .form-select {
+    border-color: #22c55e;
+    background-color: #f0fdf4;
+}
+
+.form-group.has-success .form-control:focus,
+.form-group.has-success .form-select:focus {
+    border-color: #22c55e;
+    box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.12);
+}
+
+/* =========================
+   DISABLED STATE
+========================= */
+.form-control:disabled,
+.form-control[readonly] {
+    background-color: #f6f7fb;
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+/* =========================
+   FORM HINT / HELP TEXT
+========================= */
+.form-hint {
+    margin-top: 6px;
+    font-size: 12px;
+    color: var(--text-muted);
+}
+
+/* =========================
+   FORM ROW (inline inputs)
+========================= */
+.form-row {
+    display: flex;
+    gap: 16px;
+}
+
+.form-row .form-group {
+    flex: 1;
+}
+
+.form-row-3 {
+    display: flex;
+    gap: 16px;
+}
+
+.form-row-3 .form-group {
+    flex: 1;
+}
+
+@media (max-width: 480px) {
+
+    .form-row,
+    .form-row-3 {
+        flex-direction: column;
+        gap: 0;
+    }
+}
+
+/* =========================
+   FORM ACTIONS
+========================= */
+.form-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 24px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border-color);
+}
+
+.form-actions-right {
+    justify-content: flex-end;
+}
+
+.form-actions-between {
+    justify-content: space-between;
+}
+
+/* =========================
+   FORM SECTION DIVIDER
+========================= */
+.form-section {
+    margin-top: 24px;
+    margin-bottom: 20px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border-color);
+}
+
+.form-section-title {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 16px;
+}
+
+/* =========================
+   TOGGLE SWITCH
+========================= */
+.form-switch {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+}
+
+.form-switch input {
+    display: none;
+}
+
+.switch-slider {
+    width: 44px;
+    height: 24px;
+    background: var(--border-color);
+    border-radius: 24px;
+    position: relative;
+    transition: all 0.3s ease;
+    flex-shrink: 0;
+}
+
+.switch-slider::before {
+    content: '';
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    background: #fff;
+    border-radius: 50%;
+    top: 3px;
+    left: 3px;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+}
+
+.form-switch input:checked+.switch-slider {
+    background: var(--primary);
+}
+
+.form-switch input:checked+.switch-slider::before {
+    transform: translateX(20px);
+}
+
+.switch-label {
+    font-size: 14px;
+    color: var(--text-main);
+    user-select: none;
+}
+
+/* =========================
+   CHECKBOX
+========================= */
+.form-check {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+.form-check:last-child {
+    margin-bottom: 0;
+}
+
+.form-check input {
+    display: none;
+}
+
+.check-box {
+    width: 20px;
+    height: 20px;
+    border: 2px solid var(--border-color);
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+    flex-shrink: 0;
+}
+
+.check-box svg,
+.check-box i {
+    width: 12px;
+    height: 12px;
+    stroke: #fff;
+    color: #fff;
+    opacity: 0;
+    transform: scale(0.5);
+    transition: all 0.2s ease;
+}
+
+.form-check input:checked+.check-box {
+    background: var(--primary);
+    border-color: var(--primary);
+}
+
+.form-check input:checked+.check-box svg,
+.form-check input:checked+.check-box i {
+    opacity: 1;
+    transform: scale(1);
+}
+
+.form-check:hover .check-box {
+    border-color: var(--primary);
+}
+
+/* =========================
+   RADIO
+========================= */
+.radio-box {
+    width: 20px;
+    height: 20px;
+    border: 2px solid var(--border-color);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+    flex-shrink: 0;
+}
+
+.radio-box::before {
+    content: '';
+    width: 10px;
+    height: 10px;
+    background: var(--primary);
+    border-radius: 50%;
+    opacity: 0;
+    transform: scale(0);
+    transition: all 0.2s ease;
+}
+
+.form-check input:checked+.radio-box {
+    border-color: var(--primary);
+}
+
+.form-check input:checked+.radio-box::before {
+    opacity: 1;
+    transform: scale(1);
+}
+
+.form-check:hover .radio-box {
+    border-color: var(--primary);
+}
+
+.check-label {
+    font-size: 14px;
+    color: var(--text-main);
+    user-select: none;
+}
+
+/* =========================
+   MULTIPLE SELECT (Tags)
+========================= */
+.multi-select-wrap {
+    position: relative;
+}
+
+.multi-select {
+    min-height: 46px;
+    padding: 8px 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    background: #fff;
+}
+
+.multi-select:hover {
+    border-color: #d1d1e0;
+}
+
+.multi-select.focused {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(107, 78, 255, 0.12);
+}
+
+.multi-select-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 8px 4px 10px;
+    background: rgba(107, 78, 255, 0.1);
+    color: var(--primary);
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.multi-select-tag button {
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    color: var(--primary);
+    display: flex;
+    opacity: 0.7;
+}
+
+.multi-select-tag button:hover {
+    opacity: 1;
+}
+
+.multi-select-tag button svg {
+    width: 14px;
+    height: 14px;
+}
+
+.multi-select-input {
+    border: none;
+    outline: none;
+    flex: 1;
+    min-width: 100px;
+    font-size: 14px;
+    padding: 4px 0;
+    background: transparent;
+}
+
+.multi-select-input::placeholder {
+    color: var(--text-muted);
+}
+
+.multi-select-dropdown {
+    position: absolute;
+    top: calc(100% + 6px);
+    left: 0;
+    right: 0;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+    border: 1px solid var(--border-color);
+    max-height: 200px;
+    overflow-y: auto;
+    z-index: 100;
+    display: none;
+}
+
+.multi-select-dropdown.show {
+    display: block;
+}
+
+.multi-select-option {
+    padding: 10px 14px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: background 0.15s;
+}
+
+.multi-select-option:hover {
+    background: rgba(107, 78, 255, 0.06);
+}
+
+.multi-select-option.selected {
+    background: rgba(107, 78, 255, 0.1);
+    color: var(--primary);
+}
+
+.multi-select-option .option-check {
+    width: 18px;
+    height: 18px;
+    border: 2px solid var(--border-color);
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.multi-select-option.selected .option-check {
+    background: var(--primary);
+    border-color: var(--primary);
+}
+
+.multi-select-option .option-check svg,
+.multi-select-option .option-check i {
+    width: 12px;
+    height: 12px;
+    stroke: #fff;
+    color: #fff;
+    display: none;
+}
+
+.multi-select-option.selected .option-check svg,
+.multi-select-option.selected .option-check i {
+    display: block;
+}
+
+.multi-select-empty {
+    padding: 20px;
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 13px;
+}

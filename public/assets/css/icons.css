@@ -1,0 +1,217 @@
+/* =========================
+   ICONS PAGE
+========================= */
+
+/* Search Wrap */
+.icons-search-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.icons-search-wrap .form-input-icon {
+    flex: 1;
+    max-width: 400px;
+}
+
+.icons-count {
+    font-size: 14px;
+    color: var(--text-muted);
+    white-space: nowrap;
+}
+
+.icons-count span {
+    font-weight: 600;
+    color: var(--primary);
+}
+
+/* =========================
+   ICONS GRID
+========================= */
+.icons-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    gap: 12px;
+}
+
+/* Icon Card */
+.icon-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 12px;
+    background: #fafbfc;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: var(--transition);
+    position: relative;
+}
+
+.icon-card:hover {
+    border-color: var(--primary);
+    background: var(--primary-bg);
+}
+
+.icon-card:hover .icon-preview {
+    color: var(--primary);
+}
+
+/* Icon Preview */
+.icon-preview {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-main);
+    margin-bottom: 10px;
+    transition: var(--transition);
+}
+
+.icon-preview i,
+.icon-preview svg {
+    width: 24px;
+    height: 24px;
+}
+
+/* Icon Name */
+.icon-name {
+    font-size: 11px;
+    color: var(--text-muted);
+    text-align: center;
+    word-break: break-word;
+}
+
+/* Copy Button */
+.icon-copy {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    width: 24px;
+    height: 24px;
+    background: var(--bg-white);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-sm);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: var(--transition);
+    cursor: pointer;
+}
+
+.icon-card:hover .icon-copy {
+    opacity: 1;
+}
+
+.icon-copy:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+}
+
+.icon-copy i,
+.icon-copy svg {
+    width: 12px;
+    height: 12px;
+}
+
+/* Empty State */
+.icons-empty {
+    grid-column: 1 / -1;
+    padding: 60px 20px;
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 14px;
+}
+
+/* =========================
+   USAGE EXAMPLES
+========================= */
+.usage-examples {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.usage-item h5 {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-bottom: 8px;
+}
+
+.usage-item code {
+    display: block;
+    padding: 12px 14px;
+    background: #fafbfc;
+    border-radius: var(--radius-md);
+    font-size: 13px;
+    color: var(--text-main);
+    word-break: break-all;
+}
+
+/* =========================
+   TOAST NOTIFICATION
+========================= */
+.toast {
+    position: fixed;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%) translateY(100px);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 20px;
+    background: var(--dark);
+    color: #fff;
+    border-radius: var(--radius-md);
+    font-size: 14px;
+    font-weight: 500;
+    box-shadow: var(--shadow-lg);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    z-index: 9999;
+}
+
+.toast.show {
+    transform: translateX(-50%) translateY(0);
+    opacity: 1;
+    visibility: visible;
+}
+
+.toast i,
+.toast svg {
+    width: 18px;
+    height: 18px;
+    color: var(--success);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+    .icons-search-wrap {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .icons-search-wrap .form-input-icon {
+        max-width: 100%;
+    }
+
+    .icons-grid {
+        grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+        gap: 8px;
+    }
+
+    .icon-card {
+        padding: 16px 8px;
+    }
+
+    .icon-copy {
+        opacity: 1;
+    }
+}

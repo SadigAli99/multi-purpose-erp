@@ -1,0 +1,366 @@
+/* =========================
+   CALENDAR LAYOUT
+========================= */
+
+.calendar-layout {
+    display: grid;
+    grid-template-columns: 1fr 320px;
+    gap: 24px;
+}
+
+.calendar-main {
+    min-width: 0;
+}
+
+.calendar-sidebar {
+    min-width: 0;
+}
+
+/* =========================
+   CALENDAR HEADER
+========================= */
+.calendar-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 20px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.calendar-nav {
+    display: flex;
+    gap: 8px;
+}
+
+.calendar-title {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.calendar-actions {
+    display: flex;
+    gap: 8px;
+}
+
+/* =========================
+   CALENDAR BODY
+========================= */
+.calendar-body {
+    padding: 16px;
+}
+
+/* Weekdays Header */
+.calendar-weekdays {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 4px;
+    margin-bottom: 8px;
+}
+
+.calendar-weekday {
+    padding: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    text-align: center;
+    text-transform: uppercase;
+}
+
+/* Days Grid */
+.calendar-days {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 4px;
+}
+
+/* Calendar Day */
+.calendar-day {
+    min-height: 80px;
+    padding: 8px;
+    background: var(--bg-white);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.calendar-day:hover {
+    border-color: var(--primary);
+}
+
+.calendar-day.other-month {
+    background: #fafbfc;
+    opacity: 0.5;
+}
+
+.calendar-day.today {
+    border-color: var(--primary);
+    background: var(--primary-bg);
+}
+
+.calendar-day.today .day-number {
+    color: var(--primary);
+    font-weight: 700;
+}
+
+.calendar-day.selected {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px var(--primary-bg);
+}
+
+/* Day Number */
+.day-number {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text-main);
+    margin-bottom: 4px;
+}
+
+/* Day Events (dots) */
+.day-events {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+}
+
+.day-event {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--primary);
+}
+
+.day-event.event-primary {
+    background: var(--primary);
+}
+
+.day-event.event-success {
+    background: var(--success);
+}
+
+.day-event.event-warning {
+    background: var(--warning);
+}
+
+.day-event.event-danger {
+    background: var(--danger);
+}
+
+/* =========================
+   SELECTED DATE (Sidebar)
+========================= */
+.selected-date {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.selected-date-day {
+    font-size: 48px;
+    font-weight: 700;
+    color: var(--primary);
+    line-height: 1;
+}
+
+.selected-date-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.selected-date-weekday {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text-main);
+}
+
+.selected-date-full {
+    font-size: 14px;
+    color: var(--text-muted);
+}
+
+/* =========================
+   EVENT LIST (Sidebar)
+========================= */
+.event-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.event-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 16px;
+    border-bottom: 1px solid var(--border-color);
+    transition: var(--transition);
+}
+
+.event-item:last-child {
+    border-bottom: none;
+}
+
+.event-item:hover {
+    background: #fafbfc;
+}
+
+/* Event Date Box */
+.event-date {
+    width: 48px;
+    padding: 8px;
+    background: var(--primary-bg);
+    border-radius: var(--radius-md);
+    text-align: center;
+    flex-shrink: 0;
+}
+
+.event-item.event-primary .event-date {
+    background: var(--primary-bg);
+    color: var(--primary);
+}
+
+.event-item.event-success .event-date {
+    background: var(--success-bg);
+    color: var(--success);
+}
+
+.event-item.event-warning .event-date {
+    background: var(--warning-bg);
+    color: var(--warning);
+}
+
+.event-item.event-danger .event-date {
+    background: var(--danger-bg);
+    color: var(--danger);
+}
+
+.event-date-day {
+    font-size: 18px;
+    font-weight: 700;
+    display: block;
+    line-height: 1;
+}
+
+.event-date-month {
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    display: block;
+    margin-top: 2px;
+}
+
+/* Event Info */
+.event-info {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.event-title {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text-main);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.event-time {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-top: 2px;
+}
+
+.event-time i,
+.event-time svg {
+    width: 12px;
+    height: 12px;
+}
+
+/* =========================
+   EVENT CATEGORIES (Sidebar)
+========================= */
+.event-categories {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.event-category {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.event-category input {
+    display: none;
+}
+
+.category-color {
+    width: 12px;
+    height: 12px;
+    border-radius: 4px;
+    flex-shrink: 0;
+}
+
+.category-name {
+    font-size: 14px;
+    color: var(--text-main);
+}
+
+.event-category input:not(:checked)+.category-color {
+    opacity: 0.3;
+}
+
+.event-category input:not(:checked)~.category-name {
+    color: var(--text-muted);
+    text-decoration: line-through;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 1024px) {
+    .calendar-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .calendar-sidebar {
+        order: -1;
+    }
+}
+
+@media (max-width: 768px) {
+    .calendar-day {
+        min-height: 60px;
+        padding: 6px;
+    }
+
+    .day-number {
+        font-size: 12px;
+    }
+
+    .calendar-weekday {
+        font-size: 10px;
+        padding: 6px 4px;
+    }
+}
+
+@media (max-width: 480px) {
+    .calendar-day {
+        min-height: 48px;
+        padding: 4px;
+    }
+
+    .day-events {
+        display: none;
+    }
+
+    .selected-date-day {
+        font-size: 36px;
+    }
+}

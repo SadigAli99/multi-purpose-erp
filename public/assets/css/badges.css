@@ -1,0 +1,185 @@
+/* =========================
+   BADGES
+========================= */
+
+/* Base Badge */
+.badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 10px;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.4;
+    border-radius: 20px;
+    white-space: nowrap;
+}
+
+.badge i,
+.badge svg {
+    width: 12px;
+    height: 12px;
+}
+
+/* Solid Badges */
+.badge-primary {
+    background: var(--primary);
+    color: #fff;
+}
+
+.badge-success {
+    background: var(--success);
+    color: #fff;
+}
+
+.badge-danger {
+    background: var(--danger);
+    color: #fff;
+}
+
+.badge-warning {
+    background: var(--warning);
+    color: #fff;
+}
+
+.badge-info {
+    background: var(--info);
+    color: #fff;
+}
+
+.badge-dark {
+    background: var(--dark);
+    color: #fff;
+}
+
+/* Soft Badges (default style) */
+.badge-soft-primary,
+.badge-primary-soft {
+    background: var(--primary-bg);
+    color: var(--primary);
+}
+
+.badge-soft-success,
+.badge-success-soft {
+    background: var(--success-bg);
+    color: #16a34a;
+}
+
+.badge-soft-danger,
+.badge-danger-soft {
+    background: var(--danger-bg);
+    color: #dc2626;
+}
+
+.badge-soft-warning,
+.badge-warning-soft {
+    background: var(--warning-bg);
+    color: #d97706;
+}
+
+.badge-soft-info,
+.badge-info-soft {
+    background: var(--info-bg);
+    color: #2563eb;
+}
+
+/* Badge with Dot */
+.badge-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: currentColor;
+}
+
+/* =========================
+   ALERTS
+========================= */
+
+/* Base Alert */
+.alert {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 14px 16px;
+    border-radius: var(--radius-md);
+    margin-bottom: 16px;
+}
+
+.alert:last-child {
+    margin-bottom: 0;
+}
+
+.alert>i,
+.alert>svg {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+    margin-top: 1px;
+}
+
+.alert-content {
+    flex: 1;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.alert-content strong {
+    font-weight: 600;
+}
+
+.alert-close {
+    background: none;
+    border: none;
+    padding: 4px;
+    cursor: pointer;
+    opacity: 0.6;
+    color: inherit;
+    display: flex;
+    margin-left: auto;
+}
+
+.alert-close:hover {
+    opacity: 1;
+}
+
+.alert-close i,
+.alert-close svg {
+    width: 18px;
+    height: 18px;
+}
+
+/* Alert Colors */
+.alert-primary {
+    background: var(--primary-bg);
+    color: var(--primary);
+}
+
+.alert-success {
+    background: var(--success-bg);
+    color: #16a34a;
+}
+
+.alert-danger {
+    background: var(--danger-bg);
+    color: #dc2626;
+}
+
+.alert-warning {
+    background: var(--warning-bg);
+    color: #d97706;
+}
+
+.alert-info {
+    background: var(--info-bg);
+    color: #2563eb;
+}
+
+/* =========================
+   BADGE GROUP (for UI page)
+========================= */
+.badge-group-demo {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+}

@@ -1,0 +1,376 @@
+/* =========================
+   FILE UPLOAD
+========================= */
+
+/* Drop Zone */
+.file-upload {
+    position: relative;
+}
+
+.file-dropzone {
+    border: 2px dashed var(--border-color);
+    border-radius: 12px;
+    padding: 32px 24px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    background: #fafbfc;
+}
+
+.file-dropzone:hover {
+    border-color: var(--primary);
+    background: rgba(107, 78, 255, 0.03);
+}
+
+.file-dropzone.dragover {
+    border-color: var(--primary);
+    background: rgba(107, 78, 255, 0.06);
+    transform: scale(1.01);
+}
+
+.file-dropzone-icon {
+    width: 48px;
+    height: 48px;
+    margin: 0 auto 16px;
+    color: var(--text-muted);
+}
+
+.file-dropzone-icon svg,
+.file-dropzone-icon i {
+    width: 100%;
+    height: 100%;
+}
+
+.file-dropzone-text {
+    font-size: 14px;
+    color: var(--text-main);
+    margin-bottom: 4px;
+}
+
+.file-dropzone-text span {
+    color: var(--primary);
+    font-weight: 500;
+}
+
+.file-dropzone-hint {
+    font-size: 12px;
+    color: var(--text-muted);
+}
+
+.file-dropzone input[type="file"] {
+    display: none;
+}
+
+/* =========================
+   FILE LIST
+========================= */
+.file-list {
+    margin-top: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* File Item */
+.file-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    background: #fff;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    transition: all 0.2s ease;
+}
+
+.file-item:hover {
+    border-color: #d1d1e0;
+}
+
+.file-item.uploading {
+    background: #fafbfc;
+}
+
+.file-item.success {
+    border-color: #22c55e;
+    background: #f0fdf4;
+}
+
+.file-item.error {
+    border-color: #ef4444;
+    background: #fef2f2;
+}
+
+/* File Preview */
+.file-preview {
+    width: 48px;
+    height: 48px;
+    border-radius: 8px;
+    overflow: hidden;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f0f1f5;
+}
+
+.file-preview img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.file-preview-icon {
+    width: 24px;
+    height: 24px;
+    color: var(--text-muted);
+}
+
+.file-preview-icon svg,
+.file-preview-icon i {
+    width: 100%;
+    height: 100%;
+}
+
+/* File type specific colors */
+.file-preview.file-pdf {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.file-preview.file-doc {
+    background: #dbeafe;
+    color: #2563eb;
+}
+
+.file-preview.file-xls {
+    background: #dcfce7;
+    color: #16a34a;
+}
+
+.file-preview.file-zip {
+    background: #fef3c7;
+    color: #d97706;
+}
+
+.file-preview.file-video {
+    background: #f3e8ff;
+    color: #9333ea;
+}
+
+.file-preview.file-audio {
+    background: #fce7f3;
+    color: #db2777;
+}
+
+/* File Info */
+.file-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.file-name {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text-main);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    margin-bottom: 4px;
+}
+
+.file-meta {
+    font-size: 12px;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.file-size {
+    /* default */
+}
+
+.file-status {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.file-status.success {
+    color: #22c55e;
+}
+
+.file-status.error {
+    color: #ef4444;
+}
+
+/* =========================
+   PROGRESS BAR
+========================= */
+.file-progress {
+    flex: 1;
+    min-width: 0;
+}
+
+.file-progress-bar {
+    height: 6px;
+    background: #e6e6ef;
+    border-radius: 3px;
+    overflow: hidden;
+    margin-bottom: 6px;
+}
+
+.file-progress-fill {
+    height: 100%;
+    background: var(--primary);
+    border-radius: 3px;
+    width: 0%;
+    transition: width 0.3s ease, background 0.3s ease;
+}
+
+.file-progress-fill.success {
+    background: #22c55e;
+}
+
+.file-progress-fill.error {
+    background: #ef4444;
+}
+
+.file-progress-text {
+    font-size: 11px;
+    color: var(--text-muted);
+    display: flex;
+    justify-content: space-between;
+}
+
+/* =========================
+   FILE ACTIONS
+========================= */
+.file-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+}
+
+.file-action-btn {
+    width: 32px;
+    height: 32px;
+    border: none;
+    background: transparent;
+    border-radius: 6px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-muted);
+    transition: all 0.2s ease;
+}
+
+.file-action-btn:hover {
+    background: rgba(107, 78, 255, 0.08);
+    color: var(--primary);
+}
+
+.file-action-btn.delete:hover {
+    background: rgba(239, 68, 68, 0.08);
+    color: #ef4444;
+}
+
+.file-action-btn svg,
+.file-action-btn i {
+    width: 18px;
+    height: 18px;
+}
+
+/* =========================
+   COMPACT VARIANT
+========================= */
+.file-upload.compact .file-dropzone {
+    padding: 20px 16px;
+}
+
+.file-upload.compact .file-dropzone-icon {
+    width: 32px;
+    height: 32px;
+    margin-bottom: 10px;
+}
+
+.file-upload.compact .file-item {
+    padding: 10px;
+}
+
+.file-upload.compact .file-preview {
+    width: 40px;
+    height: 40px;
+}
+
+/* =========================
+   IMAGE GALLERY VARIANT
+========================= */
+.file-upload.gallery .file-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    gap: 12px;
+}
+
+.file-upload.gallery .file-item {
+    flex-direction: column;
+    padding: 8px;
+    text-align: center;
+}
+
+.file-upload.gallery .file-preview {
+    width: 100%;
+    height: 80px;
+    margin-bottom: 8px;
+}
+
+.file-upload.gallery .file-info {
+    width: 100%;
+}
+
+.file-upload.gallery .file-name {
+    font-size: 12px;
+}
+
+.file-upload.gallery .file-actions {
+    position: absolute;
+    top: 4px;
+    right: 4px;
+}
+
+.file-upload.gallery .file-item {
+    position: relative;
+}
+
+.file-upload.gallery .file-action-btn {
+    width: 24px;
+    height: 24px;
+    background: rgba(255, 255, 255, 0.9);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.file-upload.gallery .file-action-btn svg,
+.file-upload.gallery .file-action-btn i {
+    width: 14px;
+    height: 14px;
+}
+
+/* =========================
+   ERROR STATE
+========================= */
+.form-group.has-error .file-dropzone {
+    border-color: #ef4444;
+    background: #fef2f2;
+}
+
+/* =========================
+   DISABLED STATE
+========================= */
+.file-upload.disabled .file-dropzone {
+    opacity: 0.6;
+    cursor: not-allowed;
+    pointer-events: none;
+}

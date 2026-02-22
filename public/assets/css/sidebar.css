@@ -1,0 +1,154 @@
+/* SIDEBAR */
+.sidebar {
+    background: var(--bg-white);
+    width: 240px;
+    min-height: calc(100vh - 60px);
+    border-right: 1px solid var(--border-color);
+    padding: 16px 0;
+}
+
+/* Header */
+.sidebar-header {
+    padding: 0 20px 12px;
+    margin-bottom: 10px;
+}
+
+.sidebar-title {
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    letter-spacing: 0.5px;
+}
+
+/* Menu */
+.sidebar-menu {
+    list-style: none;
+}
+
+.sidebar-item {
+    margin: 4px 0;
+}
+
+/* Link */
+.sidebar-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 20px;
+    text-decoration: none;
+    color: var(--text-main);
+    border-radius: 8px;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+/* =========================
+   SIDEBAR DROPDOWN
+========================= */
+
+.has-dropdown .sidebar-submenu {
+    display: none;
+    flex-direction: column;
+    padding-left: 48px;
+    margin-top: 4px;
+}
+
+.has-dropdown.open .sidebar-submenu {
+    display: flex;
+}
+
+.sidebar-submenu li {
+    margin: 2px 0;
+}
+
+.sidebar-sublink {
+    font-size: 13px;
+    padding: 8px 0;
+    color: var(--text-muted);
+    text-decoration: none;
+}
+
+.sidebar-sublink:hover {
+    color: var(--primary);
+}
+
+/* arrow */
+.dropdown-icon {
+    margin-left: auto;
+    width: 16px;
+    height: 16px;
+    transition: transform 0.2s ease;
+}
+
+.has-dropdown.open .dropdown-icon {
+    transform: rotate(180deg);
+}
+
+/* =========================
+   COLLAPSED SIDEBAR FIX
+========================= */
+
+.sidebar.collapsed .sidebar-submenu,
+.sidebar.collapsed .dropdown-icon {
+    display: none;
+}
+
+
+/* Icon */
+.sidebar-link svg {
+    width: 18px;
+    height: 18px;
+    stroke: var(--text-muted);
+}
+
+/* Hover */
+.sidebar-link:hover {
+    background: rgba(107, 78, 255, 0.08);
+}
+
+.sidebar-link:hover svg {
+    stroke: var(--primary);
+}
+
+/* Active */
+.sidebar-item.active .sidebar-link {
+    background: linear-gradient(135deg,
+            rgba(107, 78, 255, 0.15),
+            rgba(143, 123, 255, 0.15));
+    color: var(--primary);
+}
+
+.sidebar-item.active svg {
+    stroke: var(--primary);
+}
+
+/* Text */
+.sidebar-text {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* Divider */
+.sidebar-divider {
+    height: 1px;
+    background: var(--border-color);
+    margin: 12px 20px;
+}
+
+/* COLLAPSED SIDEBAR */
+.sidebar.collapsed {
+    width: 72px;
+}
+
+.sidebar.collapsed .sidebar-text,
+.sidebar.collapsed .sidebar-title {
+    display: none;
+}
+
+.sidebar.collapsed .sidebar-link {
+    justify-content: center;
+}
+
+.sidebar.collapsed .sidebar-link svg {
+    margin: 0;
+}

@@ -1,0 +1,45 @@
+/* =========================
+   ADMIN PANEL - Main CSS
+   Bütün komponent CSS-ləri buradan import olunur
+========================= */
+
+/* Base */
+@import "./base.css";
+@import "./utilities.css";
+
+/* Layout */
+@import "./layout.css";
+@import "./navbar.css";
+@import "./sidebar.css";
+
+/* Components */
+@import "./buttons.css";
+@import "./cards.css";
+@import "./dropdown.css";
+@import "./badges.css";
+@import "./modal.css";
+
+/* Forms */
+@import "./form.css";
+@import "./file-upload.css";
+
+/* Table */
+@import "./table.css";
+
+/* Pages */
+@import "./calendar.css";
+@import "./profile.css";
+@import "./icons.css";
+@import "./ui-elements.css";
+
+#toast-container {
+    z-index: 999999 !important;
+}
+
+#toast-container .toast {
+    visibility: visible !important;
+}
+
+
+/* Responsive (ən sonda olmalıdır) */
+@import "./responsive.css";

@@ -1,0 +1,75 @@
+/* =========================
+   LAYOUT
+========================= */
+
+.layout {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+    height: 60px;
+    background: var(--bg-white);
+    border-bottom: 1px solid var(--border-color);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.body {
+    flex: 1;
+    display: flex;
+}
+
+.sidebar {
+    width: 240px;
+    background: var(--bg-white);
+    border-right: 1px solid var(--border-color);
+    flex-shrink: 0;
+}
+
+.content {
+    flex: 1;
+    padding: 24px;
+    min-width: 0;
+    overflow-x: hidden;
+}
+
+/* =========================
+   PAGE HEADER
+========================= */
+.page-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.page-header h1 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.page-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+/* =========================
+   PAGE CONTENT
+========================= */
+.page-content {
+    /* Default - transparent, hər səhifə özü card istifadə edəcək */
+}
+
+/* Card wrapper variant */
+.page-content.has-bg {
+    background: var(--bg-white);
+    padding: 20px;
+    border-radius: var(--radius-lg);
+}

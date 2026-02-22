@@ -1,0 +1,112 @@
+/* =========================
+   DROPDOWN
+========================= */
+
+.dropdown {
+    position: relative;
+    display: inline-flex;
+}
+
+/* Dropdown Toggle */
+.dropdown-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.dropdown-toggle i,
+.dropdown-toggle svg {
+    width: 18px;
+    height: 18px;
+}
+
+/* Dropdown Menu */
+.dropdown-menu {
+    position: absolute;
+    right: 0;
+    top: calc(100% + 6px);
+    min-width: 180px;
+    background: var(--bg-white);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg);
+    border: 1px solid var(--border-color);
+    padding: 6px;
+    display: none;
+    z-index: 1000;
+}
+
+/* Show states */
+.dropdown.open .dropdown-menu,
+.dropdown-menu.show {
+    display: block;
+}
+
+/* Dropdown Item */
+.dropdown-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    padding: 10px 12px;
+    border: none;
+    background: none;
+    border-radius: var(--radius-sm);
+    font-size: 13px;
+    color: var(--text-main);
+    cursor: pointer;
+    text-align: left;
+    transition: var(--transition);
+    text-decoration: none;
+}
+
+.dropdown-item:hover {
+    background: var(--primary-bg);
+}
+
+.dropdown-item i,
+.dropdown-item svg {
+    width: 16px;
+    height: 16px;
+    color: var(--text-muted);
+    flex-shrink: 0;
+}
+
+.dropdown-item:hover i,
+.dropdown-item:hover svg {
+    color: var(--primary);
+}
+
+/* Danger item */
+.dropdown-item.text-danger {
+    color: var(--danger);
+}
+
+.dropdown-item.text-danger i,
+.dropdown-item.text-danger svg {
+    color: var(--danger);
+}
+
+.dropdown-item.text-danger:hover {
+    background: var(--danger-bg);
+}
+
+/* Dropdown Divider */
+.dropdown-divider {
+    height: 1px;
+    background: var(--border-color);
+    margin: 6px 0;
+}
+
+/* =========================
+   DROPDOWN DEMO (for UI page)
+========================= */
+.dropdown-demo-wrap {
+    min-height: 200px;
+}
+
+.dropdown-demo-wrap .dropdown-menu {
+    display: block;
+    position: relative;
+    top: auto;
+    box-shadow: var(--shadow-md);
+}
